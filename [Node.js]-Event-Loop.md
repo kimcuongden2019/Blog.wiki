@@ -110,7 +110,7 @@ Kết quả sẽ là:
 
 Đó là một sự khác biệt lớn giữa Promise (và Async / await, được xây dựng dựa trên Promise). 
 
-# Tói Lại
+# Tóm Lại
 
-Chức năng sẽ thực hiện Function thông thường trước, sau đó đến Promise, và cuối cùng là setTimeout.
+Chức năng sẽ thực hiện Normal Function trước, sau đó đến Promise, và cuối cùng là setTimeout.
 
